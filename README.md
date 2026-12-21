@@ -1,28 +1,32 @@
+### Hi, I'm Hongyun
+
+Independent builder shipping local-first developer tools and reliability infrastructure.
+
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Hongyun — local-first developer tools and reliability infrastructure for Yuno, ProbeScale, RawMeter, and ClaudeYun">
+  <a href="https://x.com/followhongyun6">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/follow-on-x-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/readme/follow-on-x.svg">
+      <img src="./assets/readme/follow-on-x.svg" width="420" alt="Follow Hongyun on X at @followhongyun6">
+    </picture>
+  </a>
 </p>
 
-## Products & Public Guides
+My Products & Guides:
 
-| Product | Focus | Stack & Highlights |
+- **[Yuno](https://getyuno.app/)** — Native macOS (Swift) and Windows (Rust) pure local desktop software for deterministic network routing, Zero-MITM Fail-Closed protection, and AI CLI alignment.
+- **[ProbeScale](https://probescale.com/)** — Reliability infrastructure for websites and AI agents: HTTP/TLS, SEO/GEO, Soft-404, AgentReady Level 5, CI release gates, and an 11-tool Meta-MCP v2 server.
+- **[RawMeter](https://rawmeter.com/)** — First-party cookieless web, AI crawler, Core Web Vitals RUM, and exact multi-currency revenue attribution analytics on Rust, ClickHouse, and PostgreSQL 17 (12-tool Meta-MCP v2).
+- **[ClaudeYun](https://claudeyun.com/)** — Open bilingual field guide and interactive self-checks for Claude and Claude Code workflows, with paired `.md` mirrors and `/llms.txt`.
+
+## Open Source
+
+A selection of public tools and agent skills I maintain.
+
+| Project | What it does | Stars |
 | --- | --- | --- |
-| **[Yuno](https://getyuno.app/)** | Local desktop software | Native **macOS (Swift)** and **Windows (Rust)** utility for deterministic network routing, Zero-MITM Fail-Closed protection, AI CLI alignment, and `yuno-local-mcp` (13 local stdio tools) |
-| **[ProbeScale](https://probescale.com/)** | Reliability & SEO/GEO monitoring | Read-only HTTP/TLS/CSP/Soft-404 probes, 12 AI-crawler checks, CI release gates, AgentReady Level 5 checker, GSC & Cloudflare Edge signals, and an **11-tool Meta-MCP v2** server |
-| **[RawMeter](https://rawmeter.com/)** | First-party web & revenue analytics | Cookieless tracking, AI crawler & referral attribution, Core Web Vitals RUM, and exact multi-currency revenue reconciliation on **Rust + ClickHouse + PostgreSQL 17** (**12-tool Meta-MCP v2**) |
-| **[ClaudeYun](https://claudeyun.com/)** | Bilingual field guide | Open troubleshooting handbooks and interactive self-checks for Claude and Claude Code workflows, with paired `.md` mirrors and `/llms.txt` |
+| [yun-ds-fetch](https://github.com/Followhongyun/yun-ds-fetch) | Fetch WeChat Official Account articles cleanly into Markdown via DeepSeek Fetch. | [![GitHub Stars](https://img.shields.io/github/stars/Followhongyun/yun-ds-fetch?style=flat&label=Stars)](https://github.com/Followhongyun/yun-ds-fetch/stargazers) |
+| [apple-corners](https://github.com/Followhongyun/apple-corners) | Agent skill that preserves existing UI design while replacing corners with Apple-inspired G3 curves. | [![GitHub Stars](https://img.shields.io/github/stars/Followhongyun/apple-corners?style=flat&label=Stars)](https://github.com/Followhongyun/apple-corners/stargazers) |
+| [inkfish](https://github.com/Followhongyun/inkfish) | Local Markdown editor built with Rust on top of Quiet.md. | [![GitHub Stars](https://img.shields.io/github/stars/Followhongyun/inkfish?style=flat&label=Stars)](https://github.com/Followhongyun/inkfish/stargazers) |
 
-<p align="center">
-  <img src="./assets/readme/architecture.svg" width="100%" alt="Workflow diagram connecting ClaudeYun guides to Yuno local workstation guard, and ProbeScale reliability checks with RawMeter web and revenue telemetry">
-</p>
-
-Both SaaS platforms speak **Streamable HTTP MCP (`2025-03-26`)** with OAuth 2.1 + PKCE and publish full bilingual HTML + Markdown mirrors (`.md`, `llms.txt`, `/.well-known/ai-catalog.json`).
-
-## Selected Open Source
-
-- **[yun-ds-fetch](https://github.com/Followhongyun/yun-ds-fetch)** (`Python`) — Fetch WeChat Official Account articles cleanly into Markdown via DeepSeek Fetch.
-- **[apple-corners](https://github.com/Followhongyun/apple-corners)** (`JavaScript`) — Agent skill that preserves existing UI design while replacing corner geometry with Apple-inspired G3 continuous curves.
-- **[inkfish](https://github.com/Followhongyun/inkfish)** (`Rust`) — Local Markdown editor built on Quiet.md.
-
-## Elsewhere
-
-- **X**: [@followhongyun6](https://x.com/followhongyun6)
+[Explore more open-source projects →](https://github.com/Followhongyun?tab=repositories)

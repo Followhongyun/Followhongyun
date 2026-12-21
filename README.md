@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/calling-card-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/readme/calling-card-light.svg">
-      <img src="./assets/readme/calling-card-light.svg" width="100%" alt="Hongyun — personal calling card (indie builder, x.com/followhongyun6, github.com/Followhongyun)">
+      <img src="./assets/readme/calling-card-light.svg" width="100%" alt="洪云YUN — personal calling card (indie builder, x.com/followhongyun6, github.com/Followhongyun)">
     </picture>
   </a>
 </p>

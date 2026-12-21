@@ -17,12 +17,12 @@
     <rect x="20" y="14" width="440" height="248" rx="2" fill="#161B22" stroke="#2D333B" stroke-width="1"/>
     <line x1="21" y1="15" x2="459" y2="15" stroke="#262C36" stroke-width="1"/>
 
-    <g transform="translate(136 117)">
+    <g transform="translate(148 117)">
       <use href="#hy-mark-d" fill="#F0F3F6" transform="scale(0.42)"/>
       <text x="54" y="30"
             fill="#F0F3F6"
-            font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Avenir Next', 'Montserrat', 'Segoe UI', sans-serif"
-            font-size="25" font-weight="600" letter-spacing="3.2">HONGYUN</text>
+            font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Segoe UI', sans-serif"
+            font-size="25" font-weight="600" letter-spacing="1.6">洪云YUN</text>
     </g>
   </g>
 
@@ -35,10 +35,10 @@
 
       <use href="#hy-mark-d" fill="#F0F3F6" transform="translate(768 62) scale(1.52)"/>
 
-      <g transform="translate(544 48)" font-family="-apple-system, BlinkMacSystemFont, 'Avenir Next', 'Segoe UI', sans-serif">
+      <g transform="translate(544 48)" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Segoe UI', sans-serif">
         <use href="#hy-mark-d" fill="#F0F3F6" transform="translate(-3 -3) scale(0.32)"/>
 
-        <text x="0" y="60" fill="#F0F3F6" font-size="22" font-weight="600" letter-spacing="-0.2">Hongyun</text>
+        <text x="0" y="60" fill="#F0F3F6" font-size="22" font-weight="600" letter-spacing="0.2">洪云YUN</text>
         <text x="0" y="81" fill="#9CA3AF" font-size="14" font-weight="400">Indie builder</text>
 
         <g transform="translate(0 120)" fill="#E6EDF3" font-size="13.5" font-weight="400">

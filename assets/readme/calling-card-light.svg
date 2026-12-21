@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="278" viewBox="0 0 960 278" role="img" aria-labelledby="cc-title cc-desc">
+  <title id="cc-title">Hongyun — Personal Calling Card</title>
+  <desc id="cc-desc">Minimalist two-sided calling card for Hongyun on uncoated matte white stock with deep midnight-charcoal ink and a custom geometric HY monogram.</desc>
+
+  <defs>
+    <!-- Custom geometric H+Y ribbon monogram (viewBox ~44x32 normalized around 0,0) -->
+    <g id="hy-mark">
+      <!-- Single continuous H+Y path (zero anti-alias seam) -->
+      <path d="M0 0 H7.5 V13.5 H19.5 L29.5 0 H38 L24 18.5 V32 H16.5 V19.5 H7.5 V32 H0 Z"/>
+      <!-- Subtle detached stroke echoing architectural K/Y balance -->
+      <path d="M29.5 19 L38 32 H29.5 L24 23 Z" opacity="0.20"/>
+    </g>
+    <clipPath id="clip-left">
+      <rect x="20" y="14" width="440" height="248" rx="2"/>
+    </clipPath>
+    <clipPath id="clip-right">
+      <rect x="500" y="14" width="440" height="248" rx="2"/>
+    </clipPath>
+  </defs>
+
+  <!-- Left Card: Front (pure negative space + centered inline lockup) -->
+  <g id="card-front">
+    <!-- Subtle tactile paper contact edge -->
+    <rect x="22" y="18" width="440" height="248" rx="2" fill="#E5E7EB"/>
+    <rect x="20" y="14" width="440" height="248" rx="2" fill="#F5F6F7" stroke="#DCDEE3" stroke-width="1"/>
+    <!-- Subtle top-left paper catchlight inside -->
+    <line x1="21" y1="15" x2="459" y2="15" stroke="#FFFFFF" stroke-width="1"/>
+
+    <!-- Centered horizontal lockup: HY mark + HONGYUN wordmark -->
+    <g transform="translate(136 122)">
+      <use href="#hy-mark" fill="#161B26" transform="scale(1.0)"/>
+      <text x="58" y="25"
+            fill="#161B26"
+            font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Avenir Next', 'Montserrat', 'Segoe UI', sans-serif"
+            font-size="25" font-weight="600" letter-spacing="3.2">HONGYUN</text>
+    </g>
+  </g>
+
+  <!-- Right Card: Back (asymmetric editorial contact stack + oversized mark counterweight) -->
+  <g id="card-back">
+    <!-- Subtle tactile paper contact edge -->
+    <rect x="502" y="18" width="440" height="248" rx="2" fill="#E5E7EB"/>
+    <g clip-path="url(#clip-right)">
+      <rect x="500" y="14" width="440" height="248" rx="2" fill="#F5F6F7"/>
+      <line x1="501" y1="15" x2="939" y2="15" stroke="#FFFFFF" stroke-width="1"/>
+
+      <!-- Oversized right-side geometric monogram counterweight -->
+      <use href="#hy-mark" fill="#161B26" transform="translate(792 80) scale(3.55)"/>
+
+      <!-- Left-aligned editorial stack -->
+      <g transform="translate(544 50)" font-family="-apple-system, BlinkMacSystemFont, 'Avenir Next', 'Segoe UI', sans-serif">
+        <!-- Small standalone monogram -->
+        <use href="#hy-mark" fill="#161B26" transform="scale(0.68)"/>
+
+        <!-- Name & role -->
+        <text x="0" y="58" fill="#161B26" font-size="22" font-weight="600" letter-spacing="-0.2">Hongyun</text>
+        <text x="0" y="79" fill="#4B5563" font-size="14" font-weight="400">Independent builder</text>
+
+        <!-- Clean contact block -->
+        <g transform="translate(0 118)" fill="#1F2937" font-size="13.5" font-weight="400">
+          <text x="0" y="0">x.com/followhongyun6</text>
+          <text x="0" y="23">github.com/Followhongyun</text>
+          <text x="0" y="46" fill="#4B5563">getyuno.app · probescale.com</text>
+          <text x="0" y="67" fill="#4B5563">rawmeter.com · claudeyun.com</text>
+        </g>
+      </g>
+    </g>
+    <rect x="500" y="14" width="440" height="248" rx="2" fill="none" stroke="#DCDEE3" stroke-width="1"/>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="260" viewBox="0 0 1200 260"
+     role="img" aria-labelledby="arch-title arch-desc">
+  <title id="arch-title">How the four public projects connect</title>
+  <desc id="arch-desc">Two complementary pairs: ClaudeYun field guides feed local desktop workflows in Yuno, while ProbeScale reliability checks pair with RawMeter web, AI crawler, and revenue telemetry.</desc>
+
+  <!-- Canvas -->
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="20" fill="#0B0D10" stroke="#22262E" stroke-width="1"/>
+
+  <!-- Section header row -->
+  <text x="48" y="46"
+        fill="#8E96A4"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, monospace"
+        font-size="16" font-weight="600" letter-spacing="1.4">WORKFLOWS · LOCAL DESKTOP &amp; WEB RELIABILITY</text>
+
+  <!-- Pair A: Local AI Workstation -->
+  <g transform="translate(48 70)">
+    <rect width="532" height="150" rx="14" fill="#101318" stroke="#22262E" stroke-width="1"/>
+    <text x="24" y="34"
+          fill="#00D4A4"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, monospace"
+          font-size="16" font-weight="600" letter-spacing="1.0">01 · AI WORKSTATION</text>
+
+    <!-- Node 1: ClaudeYun -->
+    <g transform="translate(24 52)">
+      <rect width="208" height="74" rx="10" fill="#151921" stroke="#2A303B" stroke-width="1"/>
+      <text x="18" y="33" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="600">ClaudeYun</text>
+      <text x="18" y="57" fill="#8E96A4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, monospace" font-size="16">Guides &amp; .md specs</text>
+    </g>
+
+    <!-- Arrow -->
+    <g stroke="#00D4A4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="242" y1="89" x2="288" y2="89"/>
+      <path d="M280 81 L290 89 L280 97"/>
+    </g>
+
+    <!-- Node 2: Yuno -->
+    <g transform="translate(300 52)">
+      <rect width="208" height="74" rx="10" fill="#151921" stroke="#2A303B" stroke-width="1"/>
+      <text x="18" y="33" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="600">Yuno</text>
+      <text x="18" y="57" fill="#8E96A4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, monospace" font-size="16">Local guard · 13 MCP</text>
+    </g>
+  </g>
+
+  <!-- Pair B: Web & AI Agent Infrastructure -->
+  <g transform="translate(620 70)">
+    <rect width="532" height="150" rx="14" fill="#101318" stroke="#22262E" stroke-width="1"/>
+    <text x="24" y="34"
+          fill="#00D4A4"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, monospace"
+          font-size="16" font-weight="600" letter-spacing="1.0">02 · WEB &amp; AGENT OPS</text>
+
+    <!-- Node 3: ProbeScale -->
+    <g transform="translate(24 52)">
+      <rect width="208" height="74" rx="10" fill="#151921" stroke="#2A303B" stroke-width="1"/>
+      <text x="18" y="33" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="600">ProbeScale</text>
+      <text x="18" y="57" fill="#8E96A4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, monospace" font-size="16">Uptime · GEO · L5</text>
+    </g>
+
+    <!-- Bidirectional Arrow -->
+    <g stroke="#00D4A4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="244" y1="89" x2="288" y2="89"/>
+      <path d="M251 81 L241 89 L251 97"/>
+      <path d="M281 81 L291 89 L281 97"/>
+    </g>
+
+    <!-- Node 4: RawMeter -->
+    <g transform="translate(300 52)">
+      <rect width="208" height="74" rx="10" fill="#151921" stroke="#2A303B" stroke-width="1"/>
+      <text x="18" y="33" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="600">RawMeter</text>
+      <text x="18" y="57" fill="#8E96A4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, monospace" font-size="16">Traffic · AI · Revenue</text>
+    </g>
+  </g>
+</svg>

@@ -23,10 +23,8 @@ My Products & Guides:
 
 A selection of public tools and agent skills I maintain.
 
-| Project | What it does | Stars |
-| --- | --- | --- |
-| [yun-ds-fetch](https://github.com/Followhongyun/yun-ds-fetch) | Fetch WeChat Official Account articles cleanly into Markdown via DeepSeek Fetch. | [![GitHub Stars](https://img.shields.io/github/stars/Followhongyun/yun-ds-fetch?style=flat&label=Stars)](https://github.com/Followhongyun/yun-ds-fetch/stargazers) |
-| [apple-corners](https://github.com/Followhongyun/apple-corners) | Agent skill that preserves existing UI design while replacing corners with Apple-inspired G3 curves. | [![GitHub Stars](https://img.shields.io/github/stars/Followhongyun/apple-corners?style=flat&label=Stars)](https://github.com/Followhongyun/apple-corners/stargazers) |
-| [inkfish](https://github.com/Followhongyun/inkfish) | Local Markdown editor built with Rust on top of Quiet.md. | [![GitHub Stars](https://img.shields.io/github/stars/Followhongyun/inkfish?style=flat&label=Stars)](https://github.com/Followhongyun/inkfish/stargazers) |
+- **[yun-ds-fetch](https://github.com/Followhongyun/yun-ds-fetch)** — Fetch WeChat Official Account articles cleanly into Markdown via DeepSeek Fetch.
+- **[apple-corners](https://github.com/Followhongyun/apple-corners)** — Agent skill that preserves existing UI design while replacing corners with Apple-inspired G3 curves.
+- **[inkfish](https://github.com/Followhongyun/inkfish)** — Local Markdown editor built with Rust on top of Quiet.md.
 
 [Explore more open-source projects →](https://github.com/Followhongyun?tab=repositories)

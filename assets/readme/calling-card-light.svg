@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="278" viewBox="0 0 960 278" role="img" aria-labelledby="cc-title cc-desc">
   <title id="cc-title">Hongyun — Personal Calling Card</title>
-  <desc id="cc-desc">Minimalist two-sided calling card for Hongyun on uncoated matte white stock with deep midnight-charcoal ink and the flowing slanted H monogram.</desc>
+  <desc id="cc-desc">Minimalist two-sided calling card for Hongyun (洪云YUN) on uncoated matte white stock with deep midnight-charcoal ink and the custom symmetric Y-cloud mark.</desc>
 
   <defs>
-    <!-- Approved Hongyun Flowing H Monogram (100x100 exact 180-deg symmetric vector) -->
+    <!-- Approved Hongyun Y-Cloud Mark (200x129 exact G1 tangent-continuous 3-path vector, zero mask/clip) -->
     <g id="hy-mark">
-      <path d="M 26 10 H 40 L 33.4 43 C 31.8 51 36 53 42.5 47 C 51 39.2 60 36 69.8 41 L 76 10 H 90 L 74 90 H 60 L 66.6 57 C 68.2 49 64 47 57.5 53 C 49 60.8 40 64 30.2 59 L 24 90 H 10 Z"/>
+      <path d="M 45.20 128.80 L 93.50 128.80 L 93.50 81.60 A 40.00 40.00 0 0 0 69.77 45.06 L 63.58 42.31 A 45.20 45.20 0 1 0 45.20 128.80 Z"/>
+      <path d="M 154.80 128.80 A 45.20 45.20 0 1 0 136.42 42.31 L 130.23 45.06 A 40.00 40.00 0 0 0 106.50 81.60 L 106.50 128.80 L 154.80 128.80 Z"/>
+      <path d="M 53.21 23.46 A 58.40 58.40 0 0 1 146.79 23.46 L 124.94 33.19 A 53.00 53.00 0 0 0 100.00 56.17 A 53.00 53.00 0 0 0 75.06 33.19 Z"/>
     </g>
     <clipPath id="clip-right">
       <rect x="500" y="14" width="440" height="248" rx="2"/>
@@ -18,13 +20,13 @@
     <rect x="20" y="14" width="440" height="248" rx="2" fill="#F5F6F7" stroke="#DCDEE3" stroke-width="1"/>
     <line x1="21" y1="15" x2="459" y2="15" stroke="#FFFFFF" stroke-width="1"/>
 
-    <!-- Centered horizontal lockup: H mark + 洪云YUN wordmark -->
-    <g transform="translate(148 117)">
-      <use href="#hy-mark" fill="#161B26" transform="scale(0.42)"/>
-      <text x="54" y="30"
+    <!-- Centered horizontal lockup: Y-Cloud mark + 洪云YUN wordmark -->
+    <g transform="translate(156 121)">
+      <use href="#hy-mark" fill="#161B26" transform="scale(0.265)"/>
+      <text x="65" y="26"
             fill="#161B26"
             font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Segoe UI', sans-serif"
-            font-size="25" font-weight="600" letter-spacing="1.6">洪云YUN</text>
+            font-size="24" font-weight="600" letter-spacing="1.4">洪云YUN</text>
     </g>
   </g>
 
@@ -35,12 +37,12 @@
       <rect x="500" y="14" width="440" height="248" rx="2" fill="#F5F6F7"/>
       <line x1="501" y1="15" x2="939" y2="15" stroke="#FFFFFF" stroke-width="1"/>
 
-      <!-- Oversized right-side monogram counterweight -->
-      <use href="#hy-mark" fill="#161B26" transform="translate(768 62) scale(1.52)"/>
+      <!-- Oversized right-side Y-Cloud counterweight -->
+      <use href="#hy-mark" fill="#161B26" transform="translate(768 74) scale(1.06)"/>
 
       <!-- Left-aligned editorial stack -->
       <g transform="translate(544 48)" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Segoe UI', sans-serif">
-        <use href="#hy-mark" fill="#161B26" transform="translate(-3 -3) scale(0.32)"/>
+        <use href="#hy-mark" fill="#161B26" transform="translate(0 2) scale(0.205)"/>
 
         <text x="0" y="60" fill="#161B26" font-size="22" font-weight="600" letter-spacing="0.2">洪云YUN</text>
         <text x="0" y="81" fill="#4B5563" font-size="14" font-weight="400">Indie builder</text>

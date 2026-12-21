@@ -54,14 +54,14 @@
 
         <!-- Name & role -->
         <text x="0" y="58" fill="#161B26" font-size="22" font-weight="600" letter-spacing="-0.2">Hongyun</text>
-        <text x="0" y="79" fill="#4B5563" font-size="14" font-weight="400">Independent builder</text>
+        <text x="0" y="79" fill="#4B5563" font-size="14" font-weight="400">Indie builder</text>
 
         <!-- Clean contact block -->
         <g transform="translate(0 118)" fill="#1F2937" font-size="13.5" font-weight="400">
           <text x="0" y="0">x.com/followhongyun6</text>
           <text x="0" y="23">github.com/Followhongyun</text>
           <text x="0" y="46" fill="#4B5563">getyuno.app · probescale.com</text>
-          <text x="0" y="67" fill="#4B5563">rawmeter.com · claudeyun.com</text>
+          <text x="0" y="67" fill="#4B5563">rawmeter.com</text>
         </g>
       </g>
     </g>

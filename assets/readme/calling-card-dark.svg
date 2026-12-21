@@ -40,13 +40,13 @@
         <use href="#hy-mark-d" fill="#F0F3F6" transform="scale(0.68)"/>
 
         <text x="0" y="58" fill="#F0F3F6" font-size="22" font-weight="600" letter-spacing="-0.2">Hongyun</text>
-        <text x="0" y="79" fill="#9CA3AF" font-size="14" font-weight="400">Independent builder</text>
+        <text x="0" y="79" fill="#9CA3AF" font-size="14" font-weight="400">Indie builder</text>
 
         <g transform="translate(0 118)" fill="#E6EDF3" font-size="13.5" font-weight="400">
           <text x="0" y="0">x.com/followhongyun6</text>
           <text x="0" y="23">github.com/Followhongyun</text>
           <text x="0" y="46" fill="#9CA3AF">getyuno.app · probescale.com</text>
-          <text x="0" y="67" fill="#9CA3AF">rawmeter.com · claudeyun.com</text>
+          <text x="0" y="67" fill="#9CA3AF">rawmeter.com</text>
         </g>
       </g>
     </g>
